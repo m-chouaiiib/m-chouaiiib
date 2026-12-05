@@ -167,11 +167,15 @@ const chouaib = {
   <a href="https://github.com/m-chouaiiib/Bella-Store">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=m-chouaiiib&repo=Bella-Store&hide_border=true&bg_color=0D0D0D&title_color=FF6B00&icon_color=FF6B00&text_color=FFFFFF" width="49%" />
   </a>
+  <a href="https://github.com/m-chouaiiib/sahara-tourism-data-pipeline">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m-chouaiiib&repo=sahara-tourism-data-pipeline&hide_border=true&bg_color=0D0D0D&title_color=FF6B00&icon_color=FF6B00&text_color=FFFFFF" width="49%" />
+  </a>
 </p>
 
 - 🏜️ **L'Empreinte du Désert** — Live full-stack platform for a Saharan ecotourism agency in M'Hamid El Ghizlane (Next.js, TypeScript, Prisma, PostgreSQL) — [empreintedudesert.com](https://www.empreintedudesert.com/)
 - 🛡️ **CyberDune** — Full-stack platform for the EST Guelmim cybersecurity club, 300+ members (public site + back-office, roles & HR) — [cyberdune.online](https://cyberdune.online)
 - 📡 **Zabbix Network Supervision** — PFE project: network-supervision platform built with Zabbix
+- 🏜️ **Sahara Tourism Data Pipeline** — End-to-end ELT pipeline for a Saharan ecotourism agency: synthetic bookings (Faker) + Open-Meteo weather, PostgreSQL Bronze, dbt, Airflow, Power BI — 100% free, no real customer data
 
 -----
 
