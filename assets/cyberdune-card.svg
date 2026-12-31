@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="172" viewBox="0 0 440 172" role="img" aria-labelledby="title">
+<title id="title">CyberDune — WEB &amp; CYBERSECURITY</title>
+<rect x="1" y="1" width="438" height="170" rx="13" fill="#101216" stroke="#363a42"/>
+<rect x="4" y="17" width="3" height="138" rx="1.5" fill="#ff6b00"/>
+<path d="M305 23H420V150H305Z" fill="#191a1e" opacity=".7"/>
+<g stroke="#262a31" stroke-width="1" opacity=".7"><path d="M318 23v127M342 23v127M366 23v127M390 23v127M414 23v127M305 46h115M305 70h115M305 94h115M305 118h115M305 142h115"/></g>
+<text x="20" y="27" font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#ff9b52">04 / WEB &amp; CYBERSECURITY</text>
+<text x="20" y="66" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#f0f2f5">CyberDune</text>
+<text x="20" y="120" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#bbc2cc">Student-led CTF community</text>
+<text x="20" y="149" font-family="Consolas,monospace" font-size="12.5" fill="#ffb37c">Web development  /  UI &amp; UX</text>
+<g stroke="#ff8e43" stroke-width="2.5" fill="none"><path d="M364 62l34 12v24c0 17-12 28-34 40-22-12-34-23-34-40V74z" fill="#231a12"/><path d="M357 84l-11 12 11 12m14-24l11 12-11 12M365 84l-4 24" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M410 13h14v14m-14 0 14-14" fill="none" stroke="#ff9b52" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

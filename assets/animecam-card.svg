@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="172" viewBox="0 0 440 172" role="img" aria-labelledby="title">
+<title id="title">AnimeCam Studio — APPLIED AI &amp; COMPUTER VISION</title>
+<rect x="1" y="1" width="438" height="170" rx="13" fill="#101216" stroke="#363a42"/>
+<rect x="4" y="17" width="3" height="138" rx="1.5" fill="#ff6b00"/>
+<path d="M305 23H420V150H305Z" fill="#191a1e" opacity=".7"/>
+<g stroke="#262a31" stroke-width="1" opacity=".7"><path d="M318 23v127M342 23v127M366 23v127M390 23v127M414 23v127M305 46h115M305 70h115M305 94h115M305 118h115M305 142h115"/></g>
+<text x="20" y="27" font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#ff9b52">03 / APPLIED AI &amp; COMPUTER VISION</text>
+<text x="20" y="66" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#f0f2f5">AnimeCam Studio</text>
+<text x="20" y="120" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#bbc2cc">Real-time visual effects</text>
+<text x="20" y="149" font-family="Consolas,monospace" font-size="12.5" fill="#ffb37c">Python  /  OpenCV  /  MediaPipe</text>
+<g stroke="#ff8e43" stroke-width="2.5" fill="none"><path d="M327 80V63h17M385 63h17v17M327 110v17h17M385 127h17v-17"/><path d="M345 83l19-11 19 11v22l-19 12-19-12z"/><path d="M345 83l38 22m0-22l-38 22" stroke="#785035"/></g><g fill="#ffad70"><circle cx="345" cy="83" r="4"/><circle cx="383" cy="83" r="4"/><circle cx="364" cy="94" r="4"/><circle cx="345" cy="105" r="4"/><circle cx="383" cy="105" r="4"/></g>
+<path d="M410 13h14v14m-14 0 14-14" fill="none" stroke="#ff9b52" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

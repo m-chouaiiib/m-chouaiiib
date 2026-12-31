@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="172" viewBox="0 0 440 172" role="img" aria-labelledby="title">
+<title id="title">L’Empreinte du Désert — PRODUCTION SOFTWARE</title>
+<rect x="1" y="1" width="438" height="170" rx="13" fill="#101216" stroke="#363a42"/>
+<rect x="4" y="17" width="3" height="138" rx="1.5" fill="#ff6b00"/>
+<path d="M305 23H420V150H305Z" fill="#191a1e" opacity=".7"/>
+<g stroke="#262a31" stroke-width="1" opacity=".7"><path d="M318 23v127M342 23v127M366 23v127M390 23v127M414 23v127M305 46h115M305 70h115M305 94h115M305 118h115M305 142h115"/></g>
+<text x="20" y="27" font-family="Consolas,monospace" font-size="12" font-weight="700" fill="#ff9b52">02 / PRODUCTION SOFTWARE</text>
+<text x="20" y="66" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#f0f2f5">L’Empreinte</text><text x="20" y="94" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#f0f2f5">du Désert</text>
+<text x="20" y="120" font-family="Arial,Helvetica,sans-serif" font-size="15" fill="#bbc2cc">Booking &amp; admin workflows</text>
+<text x="20" y="149" font-family="Consolas,monospace" font-size="12.5" fill="#ffb37c">Next.js  /  TypeScript  /  Prisma</text>
+<g fill="none" stroke="#ff8e43" stroke-width="2.5"><rect x="322" y="62" width="82" height="72" rx="7" fill="#201b18"/><path d="M322 80h82M333 70h4m6 0h4m6 0h4"/><path d="M334 92h22v29h-22zM365 92h27M365 103h21M365 114h27" stroke-linecap="round"/></g>
+<path d="M410 13h14v14m-14 0 14-14" fill="none" stroke="#ff9b52" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
