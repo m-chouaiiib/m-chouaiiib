@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-labelledby="title desc">
+  <title id="title">Mohamed Chouaib</title>
+  <desc id="desc">Data engineering, data science and software development. Building reliable data systems and useful digital products.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101216"/><stop offset="1" stop-color="#17191f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#292c33" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6b00"/><stop offset="1" stop-color="#ffb35b"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="218" rx="18" fill="url(#bg)" stroke="#353840" stroke-width="2"/>
+  <rect x="632" y="12" width="256" height="196" rx="14" fill="url(#grid)" opacity=".7"/>
+  <path d="M48 48H93" stroke="#ff6b00" stroke-width="5" stroke-linecap="round"/>
+  <text x="48" y="81" fill="#ff9b4a" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="700" letter-spacing="2">DATA · SOFTWARE · SYSTEMS</text>
+  <text x="46" y="139" fill="#f7f8fa" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="-1.5">Mohamed Chouaib</text>
+  <text x="48" y="176" fill="#b9c0cb" font-family="Arial,Helvetica,sans-serif" font-size="19">Data Science &amp; Intelligent Systems</text>
+  <text x="48" y="199" fill="#ff9b4a" font-family="Arial,Helvetica,sans-serif" font-size="14">EST Guelmim, Morocco</text>
+  <g stroke="url(#accent)" stroke-width="2.5" fill="none">
+    <path d="M652 159L707 111L759 141L823 69L862 91" stroke-linejoin="round"/>
+    <path d="M652 175H862" stroke="#444954" stroke-dasharray="4 6"/>
+    <path d="M707 111V175M759 141V175M823 69V175" stroke="#444954" stroke-dasharray="4 6"/>
+  </g>
+  <g fill="#ff9b4a" stroke="#16191e" stroke-width="2">
+    <circle cx="652" cy="159" r="5"/><circle cx="707" cy="111" r="5"/><circle cx="759" cy="141" r="5"/><circle cx="823" cy="69" r="5"/><circle cx="862" cy="91" r="5"/>
+  </g>
+</svg>
